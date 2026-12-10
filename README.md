@@ -7,7 +7,7 @@ Static, data-driven software product site. No build step or package install is r
 - `/` — brand homepage and product/project directory
 - `/applications/camgridlite/` — CamGridLite product page
 - `/applications/tonerprint/` — TonerPrint product page
-- `/projects/civictrack/` — CivicTrack case study
+- CivicTrack links directly to the live application in a new tab: https://civictrack-balj.onrender.com/
 
 ## Updating products and releases
 
