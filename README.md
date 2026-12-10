@@ -7,7 +7,6 @@ Static, data-driven software product site. No build step or package install is r
 - `/` — brand homepage and product/project directory
 - `/applications/camgridlite/` — CamGridLite product page
 - `/applications/tonerprint/` — TonerPrint product page
-- CivicTrack links directly to the live application in a new tab: https://civictrack-balj.onrender.com/
 
 ## Updating products and releases
 
@@ -26,7 +25,6 @@ The current interface previews are CSS illustrations, not product screenshots. P
 
 - `assets/screenshots/camgridlite.webp`
 - `assets/screenshots/tonerprint.webp`
-- `assets/screenshots/civictrack.webp`
 
 Set the matching `screenshot` field in `data.js` to the root-relative path (for example, `/assets/screenshots/camgridlite.webp`). The product hero then displays that image and labels it as a product screenshot. Keep screenshots optimized for web and avoid including private camera feeds or personal information.
 
